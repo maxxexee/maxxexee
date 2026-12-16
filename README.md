@@ -54,6 +54,14 @@ foresight news researchers compiled and translated it.
 
 ---
 
+## /open source
+
+- **[helius-sdk](https://github.com/helius-labs/helius-sdk)** [#401](https://github.com/helius-labs/helius-sdk/pull/401) merged: `total` from `getAssetsByOwner` is the page count, not the result size. [#428](https://github.com/helius-labs/helius-sdk/pull/428) open: types exclude null for royalty target, delegate and edition nonce.
+- **[laserstream-sdk](https://github.com/helius-labs/laserstream-sdk)** [#162](https://github.com/helius-labs/laserstream-sdk/pull/162) fixed in #168, co-author: replay covers ~48 hours, not 3000 slots.
+- **[token-2022](https://github.com/solana-program/token-2022)** [#1646](https://github.com/solana-program/token-2022/pull/1646) closed, covered by #1610: `getExtensionTypes` throws on mints padded to `Multisig::LEN`.
+- **[surfpool](https://github.com/solana-foundation/surfpool)** [#1014](https://github.com/solana-foundation/surfpool/pull/1014) open: `simulateTransaction` ignored `accounts.encoding`. [#1015](https://github.com/solana-foundation/surfpool/issues/1015) open: accounts omitted on failed simulation.
+- **[whirlpools](https://github.com/orca-so/whirlpools)** [#1441](https://github.com/orca-so/whirlpools/pull/1441) open: `resetPositionRangeInstructions` builds a transaction the program rejects when fees or rewards are owed.
+
 ## /stack
 
 ```
