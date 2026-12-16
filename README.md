@@ -18,6 +18,9 @@ a builder with a blog problem. i ship on-chain products, then write about the
 stack underneath them: blockchains, security, smart contracts, and whatever
 economics and law happen to be leaking into the network this week.
 
+cybersecurity student at miva university. i test where an agent's guardrails
+actually hold.
+
 ```
 
 ---
@@ -26,6 +29,7 @@ economics and law happen to be leaking into the network this week.
 
 | project | what | stage |
 |---|---|---|
+| **[agent-guardrails-lab](https://github.com/maxxexee/agent-guardrails-lab)** | where guardrails actually hold when a tool-using agent handles untrusted content. four controls, one canary, measured layer by layer. | public / measured |
 | **[helius starter kit](https://github.com/maxxexee/helius-starter-kit)** | three demos, each documenting a measured lie. `replay: false` drops `fromSlot`, `createdAt` deltas go negative, `getAssetsByOwner` truncates at the page limit. | shipped / 65 tests |
 | **[vanta](https://github.com/maxxexee/vanta-mobile)** | android wallet paying through a zolana shielded pool. amount and recipient aren't derivable from chain data. the code itself bans the words *anonymous* and *untraceable*. | devnet / signed apk |
 | **[pulselock](https://github.com/maxxexee/pulse-lock)** | every solana launch, scored 0 to 100 with the breakdown showing, alerts in 100 to 400 ms. read-only, no custody. | mainnet / fly.io |
