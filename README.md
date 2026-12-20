@@ -18,8 +18,7 @@ a builder with a blog problem. i ship on-chain products, then write about the
 stack underneath them: blockchains, security, smart contracts, and whatever
 economics and law happen to be leaking into the network this week.
 
-cybersecurity student. i test where an agent's guardrails
-actually hold.
+cybersecurity student.
 
 ```
 
