@@ -10,14 +10,14 @@
 $ whoami
 A builder with a blog problem.
 
-I build on-chain products and spend a lot of time figuring out how the
+I build on chain products and spend a lot of time figuring out how the
 underlying systems work, where they fail, and why. Usually somewhere between
 Rust, Solana, security and smart contracts.
 
 I write about the things I build and the things I find along the way.
 ```
 
-<sub>[mail](mailto:oshosamuel86@gmail.com) / [x](https://x.com/maxxexee) / [github](https://github.com/maxxexee) / [linkedin](https://linkedin.com/in/samuel-o-3809b42a9) / [medium](https://medium.com/@fwmaxx)</sub>
+<sub>[mail](mailto:donm51353@gmail.com) / [x](https://x.com/maxxexee) / [github](https://github.com/maxxexee) / [linkedin](https://linkedin.com/in/samuel-o-3809b42a9) / [medium](https://medium.com/@fwmaxx)</sub>
 
 </div>
 
