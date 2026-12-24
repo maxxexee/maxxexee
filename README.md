@@ -25,17 +25,13 @@ I write about the things I build and the things I find along the way.
 
 ## /what's running
 
-| project | what | stage |
-|---|---|---|
-| **[helius starter kit](https://github.com/maxxexee/helius-starter-kit)** | three demos, each built around a measured edge case. `replay: false` drops `fromSlot`, `getAssetsByOwner` truncates at the page limit, and `total` reports the page count. 65 tests. | shipped / merged SDK fixes |
-| **[vanta](https://github.com/maxxexee/vanta-mobile)** | android wallet paying through a zolana shielded pool. amount and recipient are not derivable from chain data. 15 self-audit findings mapped to code. | devnet / signed apk |
-| **[pulselock](https://github.com/maxxexee/pulse-lock)** | every solana launch, scored 0 to 100 with the breakdown showing, alerts in 100 to 400 ms. read-only, no custody. | mainnet / fly.io |
-| **[stakely](https://github.com/maxxexee/Stakely)** | two people bet each other. anchor escrow holds it, txline proof settles it. | devnet / hackathon |
-| **[blackrail](https://github.com/maxxexee/blackrail)** | merchant gateway. addresses die after one use, so revenue is not a public ledger. | live |
-| **[replayfloor](https://github.com/maxxexee/replayfloor)** | one-binary rust tool measuring the LaserStream replay window: median 864,167 slots on devnet against 3000 documented. | measured / devnet |
-| **[agent-guardrails-lab](https://github.com/maxxexee/agent-guardrails-lab)** | where guardrails actually hold when a tool-using agent handles untrusted content. four controls, one canary, measured layer by layer. | public / measured |
-| **[r3nzo](https://github.com/maxxexee/aml-compliance-agent)** | ofac screening inside a T3 enclave. only the verdict leaves. | testnet |
-| **[attestRWA](https://github.com/maxxexee/rwas-interoperability)** | ownership proven on ethereum, acted on by creditcoin. no bridge to drain. | testnet |
+| project | what |
+|---|---|
+| **[helius starter kit](https://github.com/maxxexee/helius-starter-kit)** | merged SDK fixes. `replay: false` drops `fromSlot`; `getAssetsByOwner` truncates at the page limit; `total` reports the page count. 65 tests. |
+| **[pulselock](https://github.com/maxxexee/pulse-lock)** | every solana launch, scored 0 to 100 with the breakdown showing. alerts in 100 to 400 ms. mainnet, live on fly.io. |
+| **[replayfloor](https://github.com/maxxexee/replayfloor)** | one-binary rust tool measuring the LaserStream replay window: median 864,167 slots on devnet against 3,000 documented. |
+
+more: [vanta](https://github.com/maxxexee/vanta-mobile) / [stakely](https://github.com/maxxexee/Stakely) / [blackrail](https://github.com/maxxexee/blackrail) / [r3nzo](https://github.com/maxxexee/aml-compliance-agent) / [agent-guardrails-lab](https://github.com/maxxexee/agent-guardrails-lab) / [attestRWA](https://github.com/maxxexee/rwas-interoperability)
 
 ---
 
