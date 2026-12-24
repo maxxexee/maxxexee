@@ -55,6 +55,7 @@ foresight news researchers compiled and translated it.
 
 ## /open source
 
+- **[kora](https://github.com/solana-foundation/kora)** [#855](https://github.com/solana-foundation/kora/pull/855) merged: pricing made a second rpc call for a fee the simulation already returned. it now reuses the simulated fee when the message is unchanged, saving one rpc call per quote and two per signing request.
 - **[helius-sdk](https://github.com/helius-labs/helius-sdk)** [#401](https://github.com/helius-labs/helius-sdk/pull/401) merged: `total` from `getAssetsByOwner` is the page count, not the result size. [#428](https://github.com/helius-labs/helius-sdk/pull/428) merged: types allow null for unset royalty target, delegate and edition nonce.
 - **[laserstream-sdk](https://github.com/helius-labs/laserstream-sdk)** [#162](https://github.com/helius-labs/laserstream-sdk/pull/162) fixed in #168, co-author: replay covers ~48 hours, not 3000 slots.
 - **[surfpool](https://github.com/solana-foundation/surfpool)** [#1014](https://github.com/solana-foundation/surfpool/pull/1014), [#1042](https://github.com/solana-foundation/surfpool/pull/1042), [#1044 to #1048](https://github.com/solana-foundation/surfpool/pulls?q=author%3Amaxxexee) open: RPC fixes covering account encoding, websocket unsubscribe, block limits, token filter validation, base58 data size, cost units and future slots. [#1015](https://github.com/solana-foundation/surfpool/issues/1015) closed, fixed in #1019: accounts omitted on failed simulation.
